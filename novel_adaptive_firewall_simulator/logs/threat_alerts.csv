@@ -1,0 +1,4 @@
+timestamp_utc,src_ip,dst_ip,classification,risk_score,severity,action,reason,status
+2026-11-19T16:32:48.541043+00:00,10.0.0.55,192.168.1.20,NORMAL,30,MEDIUM,BLOCK,commonly sensitive destination port,ACKNOWLEDGED
+2026-11-19T16:32:48.549079+00:00,172.16.0.8,192.168.1.20,MALICIOUS,100,CRITICAL,ALLOW,"very high packet rate, very high byte rate, short flow with high packet rate",ACKNOWLEDGED
+2026-11-21T03:29:44.343107+00:00,192.168.1.10,192.168.1.20,SUSPICIOUS,50,HIGH,BLOCK,"commonly sensitive destination port, short flow with high packet rate",OPEN

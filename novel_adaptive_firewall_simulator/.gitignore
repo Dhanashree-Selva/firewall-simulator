@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+logs/aes_key.bin
+logs/security_events.enc
+.DS_Store

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Block_Telnet",
+    "protocol": "TCP",
+    "dst_port": "23",
+    "src_ip": "ANY",
+    "action": "BLOCK",
+    "priority": 1
+  },
+  {
+    "name": "Allow HTTPS",
+    "protocol": "TCP",
+    "dst_port": "443",
+    "src_ip": "ANY",
+    "action": "ALLOW",
+    "priority": 10
+  },
+  {
+    "name": "Alert SSH",
+    "protocol": "TCP",
+    "dst_port": "22",
+    "src_ip": "ANY",
+    "action": "ALERT",
+    "priority": 30
+  },
+  {
+    "name": "Block_Telnet",
+    "protocol": "TCP",
+    "dst_port": "23",
+    "src_ip": "0.0.0.0/0",
+    "action": "BLOCK",
+    "priority": 40
+  }
+]

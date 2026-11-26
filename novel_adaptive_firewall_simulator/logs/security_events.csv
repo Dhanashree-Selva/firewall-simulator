@@ -1,0 +1,6 @@
+src_ip,dst_ip,protocol,dst_port,flow_duration,packets_per_sec,bytes_per_sec,classification,risk_score,action,matched_rule,explanation,model_used,severity,timestamp_utc
+192.168.1.10,192.168.1.20,TCP,443,1200,12,1800,NORMAL,0,ALLOW,Allow HTTPS,no configured heuristic indicators,Heuristic fallback,LOW,2026-11-19T16:32:48.526200+00:00
+10.0.0.55,192.168.1.20,TCP,23,500,4,400,NORMAL,30,BLOCK,Block_Telnet,commonly sensitive destination port,Heuristic fallback,MEDIUM,2026-11-19T16:32:48.537048+00:00
+172.16.0.8,192.168.1.20,UDP,9999,50,950,90000,MALICIOUS,100,ALLOW,None,"very high packet rate, very high byte rate, short flow with high packet rate",Heuristic fallback,CRITICAL,2026-11-19T16:32:48.545144+00:00
+192.168.1.12,192.168.1.20,TCP,80,900,18,2500,NORMAL,0,ALLOW,None,no configured heuristic indicators,Heuristic fallback,LOW,2026-11-19T16:32:48.553088+00:00
+192.168.1.10,192.168.1.20,TCP,23,10.0,150.0,5000.0,SUSPICIOUS,50,BLOCK,Block_Telnet,"commonly sensitive destination port, short flow with high packet rate",Heuristic fallback,HIGH,2026-11-21T03:29:44.327689+00:00

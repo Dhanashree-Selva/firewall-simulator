@@ -1,0 +1,10 @@
+services:
+  firewall-simulator:
+    build: .
+    container_name: adaptive_firewall_sim
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
